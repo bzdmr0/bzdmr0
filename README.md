@@ -5,6 +5,6 @@
 ## About Me
 
 * **Interests:** Computer Vision, SNN, AI Agent Workflow, Deep Learning
-* [bzdmrsaid@gmail.com](bzdmrsaid@gmail.com)
+* [bzdmrsaid@gmail.com](https://bzdmrsaid@gmail.com)
 * [Linkedin](https://www.linkedin.com/in/muhammet-sait-b-545555142)
 * [Website](https://msbozdemir.com)
